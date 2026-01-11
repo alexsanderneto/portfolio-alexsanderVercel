@@ -1,0 +1,55 @@
+:root {
+  font-family: 'Inter', system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  /* Força o tema escuro que você criou */
+  color-scheme: dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #0f172a; /* Cor de fundo do seu projeto */
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* REGRA CRUCIAL PARA CORRIGIR O MOBILE */
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  overflow-x: hidden !important; /* Corta o que passar da largura */
+  position: relative;
+}
+
+body {
+  min-height: 100vh;
+  /* Removi o display: flex e place-items: center que centralizavam tudo */
+}
+
+/* Limpa as restrições do container principal */
+#app {
+  width: 100%;
+  margin: 0;
+  padding: 0; /* Removi o padding de 2rem que espremia o site */
+  text-align: left; /* Volta o alinhamento para o padrão */
+}
+
+a {
+  font-weight: 500;
+  color: #42b883; /* Verde Vue */
+  text-decoration: inherit;
+  transition: color 0.3s;
+}
+
+a:hover {
+  color: #33a06f;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+/* Removemos o media query "light" pois seu site é dark mode */
